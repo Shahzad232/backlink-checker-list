@@ -1,6 +1,6 @@
 # 🔗 Free Backlink Sources List
 
-Curated list of free backlink sources for SEO — profile sites, directories and content platforms that actually get indexed, maintained by an off-page SEO expert.
+Curated list of free backlink sources for SEO — profile sites, directories and content platforms that actually get indexed, maintained by an SEO expert offering all SEO services: on-page, off-page, technical, local.
 
 ![Made with HTML, CSS & JavaScript](https://img.shields.io/badge/made%20with-HTML%20%7C%20CSS%20%7C%20JS-orange)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
